@@ -27,5 +27,5 @@ Auf Basis der eXTra XSD-Schema-Dateien werden die Profilierungsdateien erstellt.
 
 # XML: Beispieldateien #
 
-  * [Phase 1](https://code.google.com/p/extra-standard/source/browse/#svn%2Ftrunk%2Fjava%2Fprocedures%2Fextra-voat12%2Fsrc%2Fmain%2Fdocs%2Fphase1%253Fstate%253Dclosed)
-  * [Phase 2](https://code.google.com/p/extra-standard/source/browse/#svn%2Ftrunk%2Fjava%2Fprocedures%2Fextra-voat12%2Fsrc%2Fmain%2Fdocs%2Fphase2)
+  * [Phase 1](https://github.com/extra-standard/extra-standard/tree/master/java/procedures/extra-voat12/src/main/docs/phase1)
+  * [Phase 2](https://github.com/extra-standard/extra-standard/tree/master/java/procedures/extra-voat12/src/main/docs/phase2)
