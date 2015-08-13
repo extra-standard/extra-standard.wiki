@@ -13,7 +13,7 @@
 
 # Phasen #
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-nachrichtenaustausch-holsendebetrieb.jpg](http://extra-standard.googlecode.com/svn/wiki/images/extra-nachrichtenaustausch-holsendebetrieb.jpg)
+![../wiki/images/images/extra-nachrichtenaustausch-holsendebetrieb.jpg](../wiki/images/extra-nachrichtenaustausch-holsendebetrieb.jpg)
 
   1. Abrufen Verarbeitungsergebnisse Fachverfahren Sterbedatenabgleich (Request - Response)
   1. Senden Fachverfahren Sterbedatenabgleich (Request - Response)
