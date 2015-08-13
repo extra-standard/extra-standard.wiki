@@ -12,7 +12,7 @@ Als Best-Practice haben sich folgende Phasen zwischen eXTra-Client und -Server b
 
 Um ein konkretes Beispiel zeigen zu können, wird das Fachverfahren _Sterbedatenabgleich Ausland_ zwischen DSRV und Deutsche Post Renten Service dargestellt.
 
-Der Lebenszyklus (Analyse, Design, Implementierung, Test und Ausführung) dieses Fachverfahrens wird in dieser Seite detailliert dokumentiert. Zusätzliche Infos siehe [Issue 9](http://code.google.com/p/extra-standard/issues/detail?id=9).
+Der Lebenszyklus (Analyse, Design, Implementierung, Test und Ausführung) dieses Fachverfahrens wird in dieser Seite detailliert dokumentiert. Zusätzliche Infos siehe [Issue 9](https://github.com/extra-standard/extra-standard/issues/9).
 
 
 # Vorgehensmodell zur Erstellung eines Fachverfahrens #
