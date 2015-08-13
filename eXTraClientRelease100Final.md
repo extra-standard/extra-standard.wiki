@@ -33,8 +33,8 @@
 
 # Bekannte Einschränkungen #
   * Es kann keine sehr große Datei in einem eXTra-Briefumschlag verschickt werden, da die Datei als String innerhalb der XML-Datei eingefügt wird. Erklärung zu diesen Einschränkungen siehe:
-    * [eXTraSpecIssues](#eXTraSpecIssues)
-    * [eXTraClientArchitekturMTOM](#eXTraClientArchitekturMTOM)
+    * [eXTraSpecIssues](eXTraSpecIssues)
+    * [eXTraClientArchitekturMTOM](eXTraClientArchitekturMTOM)
     * Issue: https://github.com/extra-standard/extra-standard/issues/76
 
 # Datenbank-Unterstützung #
