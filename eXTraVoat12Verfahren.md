@@ -15,8 +15,8 @@
 
 ![../wiki/images/images/extra-nachrichtenaustausch-holsendebetrieb.jpg](../wiki/images/extra-nachrichtenaustausch-holsendebetrieb.jpg)
 
-  1. Abrufen Verarbeitungsergebnisse Fachverfahren Sterbedatenabgleich (Request - Response)
-  1. Senden Fachverfahren Sterbedatenabgleich (Request - Response)
+  1. Abrufen Verarbeitungsergebnisse Fachverfahren VOAT12 (Request)
+  1. Senden Fachverfahren VOAT12 (Response)
 
 
 # XSD: Profilierung des eXTra-Schemas #
