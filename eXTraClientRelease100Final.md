@@ -33,9 +33,9 @@
 
 # Bekannte Einschränkungen #
   * Es kann keine sehr große Datei in einem eXTra-Briefumschlag verschickt werden, da die Datei als String innerhalb der XML-Datei eingefügt wird. Erklärung zu diesen Einschränkungen siehe:
-    * https://code.google.com/p/extra-standard/wiki/eXTraSpecIssues
-    * https://code.google.com/p/extra-standard/wiki/eXTraClientArchitekturMTOM
-    * Issue: https://code.google.com/p/extra-standard/issues/detail?id=76
+    * [eXTraSpecIssues]
+    * [eXTraClientArchitekturMTOM]
+    * Issue: https://github.com/extra-standard/extra-standard/issues/76
 
 # Datenbank-Unterstützung #
   * Oracle XE oder Oracle 11
