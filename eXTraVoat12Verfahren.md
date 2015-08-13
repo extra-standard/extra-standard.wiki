@@ -22,7 +22,7 @@
 # XSD: Profilierung des eXTra-Schemas #
 
 Auf Basis der eXTra XSD-Schema-Dateien werden die Profilierungsdateien erstellt. Hier liegen die XSD-Schema-Dateien von eXTra 1.3:
-[XSD-Schemadateien eXTra 1.3](https://github.com/extra-standard/extra-standard/tree/master/java/components/extra-schema/src/main/xsd)
+[XSD-Schemadateien eXTra 1.3](https://github.com/extra-standard/extra-standard/tree/master/java/components/extra-schema/src/main/resources/xsd)
 
 
 # XML: Beispieldateien #
