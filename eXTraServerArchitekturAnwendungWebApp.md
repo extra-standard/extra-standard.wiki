@@ -21,7 +21,7 @@ Genau diese zwei Aufgaben sind die Stärke des Frameworks [Apache Camel](http://
 
 Übertragen auf eXTra-Server sieht die **Architektur von eXTra-Server Webanwendung** so aus:
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-webapp-architecture.jpg](http://extra-standard.googlecode.com/svn/wiki/images/extra-webapp-architecture.jpg)
+![extra-webapp-architecture.jpg](../images/extra-webapp-architecture.jpg)
 
 [Das Tutorial Camel in Real Life Integration für Webanwendung und Webservice](http://goo.gl/cuo9cy) ist ein sehr gutes Beispiel und besitzt einen ähnlichen Anwendungsfall wie von eXTra-Server.
 
