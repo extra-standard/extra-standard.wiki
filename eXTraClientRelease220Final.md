@@ -10,11 +10,11 @@
   * Siehe: [eXTraClientArchitekturMTOM](eXTraClientArchitekturMTOM)
 
 ### Optimierung der Konfigurationsmöglichkeiten ###
-  * In dieser Version wird eine globale und mandantenspezifische Konfiguration eingeführt ([issue 84](https://code.google.com/p/extra-standard/issues/detail?id=84))
+  * In dieser Version wird eine globale und mandantenspezifische Konfiguration eingeführt ([issue 84](https://github.com/extra-standard/extra-standard/issues/84))
   * Dokumentation siehe [eXTraClientBetriebsanleitung](eXTraClientBetriebsanleitung)
 
 ### Verschlüssellung von Passwörtern für den Zugriff auf die Datenbank ###
-  * In dieser Version kann das Password in der Properties-Datei verschlüsselt werden ([issue 53](https://code.google.com/p/extra-standard/issues/detail?id=53)).
+  * In dieser Version kann das Password in der Properties-Datei verschlüsselt werden ([issue 53](https://github.com/extra-standard/extra-standard/issues/53)).
   * Dokumentation siehe [eXTraClientBetriebsanleitung](eXTraClientBetriebsanleitung)
 
 # Bekannte Einschränkungen #
