@@ -13,7 +13,7 @@
 
 # Phasen #
 
-![http://extra-standard.googlecode.com/svn/wiki/images/extra-nachrichtenaustausch-sendeholbetrieb.jpg](http://extra-standard.googlecode.com/svn/wiki/images/extra-nachrichtenaustausch-sendeholbetrieb.jpg)
+![../wiki/images/extra-nachrichtenaustausch-sendeholbetrieb.jpg](../wiki/images/extra-nachrichtenaustausch-sendeholbetrieb.jpg)
 
   1. Senden Fachverfahren Sterbedatenabgleich (Request - Response)
   1. Abrufen Verarbeitungsergebnisse Fachverfahren Sterbedatenabgleich (Request - Response)
