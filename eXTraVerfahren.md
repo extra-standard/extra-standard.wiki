@@ -22,5 +22,5 @@ Hier wird beschrieben, wie ein Fachverfahren umgesetzt werden kann: [Erstellung 
 
 # Fachverfahren #
 
-  * [Sterbedatenabgleich Ausland](eXTraSterbedatenVerfahren.md)
-  * [Elektronischer Antrag auf Vorschusszahlung (VOAT12)](eXTraVoat12Verfahren.md)
+  * [Sterbedatenabgleich Ausland](eXTraSterbedatenVerfahren)
+  * [Elektronischer Antrag auf Vorschusszahlung (VOAT12)](eXTraVoat12Verfahren)
