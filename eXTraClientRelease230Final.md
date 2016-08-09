@@ -14,9 +14,9 @@ Version 2.3.0 FINAL #
 ### Update der eingesetzten Frameworks auf aktuellen Stand ###
   * Die verwendeten Komponenten wurden auf einen ausreichend aktuellen Stand gebracht. ([issue 114](https://github.com/extra-standard/extra-standard/issues/114))
     Dabei sind folgende Komponenten nicht auf dem letzten Stand, da dies Anpassungen an der Codebasis erfordert hätte:
-    Spring Platform - Version 1.1.5.Release (Entspricht Spring-core 4.1.9)
-    Apache CXF -Version 3.1.6
-    AspectJ -Version 1.8.7
+    * Spring Platform - Version 1.1.5.Release (Entspricht Spring-core 4.1.9)
+    * Apache CXF -Version 3.1.6
+    * AspectJ -Version 1.8.7
 
 ### Bugfix: Compiler-Fehler in Exection.java im execution-jpa ###
   * Siehe ([issue 110](https://github.com/extra-standard/extra-standard/issues/110)).
