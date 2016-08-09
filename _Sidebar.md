@@ -35,6 +35,7 @@
 * [Entwicklungsprozess](eXTraEntwProzess)
 * [Präsentationen und Artikel](eXTraPresentations)
 * [Releases](eXTraClientReleases)
+ * [Version 2.3.0](eXTraClientRelease230Final)
  * [Version 2.2.0](eXTraClientRelease220Final)
  * [Version 1.0.0](eXTraClientRelease100Final)
  * [Version 1.0.0-M3](eXTraClientRelease100M3)
