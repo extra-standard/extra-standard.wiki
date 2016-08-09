@@ -8,8 +8,7 @@ Version 2.3.0 FINAL #
 # What's New #
 
 ### Umstellung der Java-Komponenten auf Java 8 ###
-  * ([issue 113](https://github.com/extra-standard/extra-standard/issues/113))
-    Der Build verwendet nun die aktuelle JAVA-Version.
+  * Der Build verwendet nun die aktuelle JAVA-Version. ([issue 113](https://github.com/extra-standard/extra-standard/issues/113))
 
 ### Update der eingesetzten Frameworks auf aktuellen Stand ###
   * Die verwendeten Komponenten wurden auf einen ausreichend aktuellen Stand gebracht. ([issue 114](https://github.com/extra-standard/extra-standard/issues/114))
@@ -18,14 +17,14 @@ Version 2.3.0 FINAL #
     * Apache CXF -Version 3.1.6
     * AspectJ -Version 1.8.7
 
+### Anhebung des Netzwerk-Timetouts bei der Übertragung auf 50 Minuten ###
+  * Hiermit bricht die Übertragung auch bei sehr großen Dateien nicht vorzeitig ab. ([issue 115](https://github.com/extra-standard/extra-standard/issues/115))
+
 ### Bugfix: Compiler-Fehler in Exection.java im execution-jpa ###
   * Siehe ([issue 110](https://github.com/extra-standard/extra-standard/issues/110)).
 
 ### Bugfix: Bestätigung einer Datei, die mehrmals runtergeladen ist schlägt fehl ###
   * Siehe ([issue 111](https://github.com/extra-standard/extra-standard/issues/111)).
-
-### Anhebung des Netzwerk-Timetouts bei der Übertragung auf 50 Minuten ###
-  * Hiermit bricht die Übertragung auch bei sehr großen Dateien nicht vorzeitig ab.
 
 # Bekannte Einschränkungen #
   * Nicht bekannt
